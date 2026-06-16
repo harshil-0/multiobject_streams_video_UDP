@@ -1,0 +1,7 @@
+# Ignore Python virtual environments
+cv_env/
+.cv_env/
+
+# Ignore data folders
+data/
+/data

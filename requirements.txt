@@ -1,0 +1,8 @@
+# Object Detection & Tracking (Installs PyTorch automatically)
+ultralytics==8.2.0
+
+# Computer Vision & Image Processing
+opencv-python==4.9.0.80
+
+# Configuration Management
+PyYAML==6.0.1
